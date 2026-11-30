@@ -2,6 +2,16 @@
 
 Policy, land and agriculture, economics and evidence, science and technology, places and development, and personal ideas.
 
+[![A combine harvester standing in a harvested cereal field in front of a line of trees in Vinnytsia region, Ukraine](../blog/posts/2026-11-30-plenty-of-food-645-million-hungry/ukraine-harvest-vinnytsia.jpg)](../blog/posts/2026-11-30-plenty-of-food-645-million-hungry/index.llms.md)
+
+### [Plenty of food, and 645 million people hungry](../blog/posts/2026-11-30-plenty-of-food-645-million-hungry/index.llms.md)
+
+FAO says global food supplies are generally comfortable. Its own hunger report counts 645 million people without enough to eat. The supplies are real. Much of the food is stuck, turned into fuel or fed to animals, and the bill is rising fastest for the countries least able to pay.
+
+Nov 30, 2026
+
+Elvis Kwame Ofori
+
 [![Round bales lying on a harvested field south of Carlow town, with hedgerows and trees under a blue sky](../blog/posts/2026-11-19-cap-budget-irish-presidency/carlow-round-bales.jpg)](../blog/posts/2026-11-19-cap-budget-irish-presidency/index.llms.md)
 
 ### [Ireland is chairing the CAP budget fight it is also fighting](../blog/posts/2026-11-19-cap-budget-irish-presidency/index.llms.md)
