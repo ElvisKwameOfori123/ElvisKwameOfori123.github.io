@@ -3,7 +3,7 @@ title: "Plenty of food, and 645 million people hungry"
 pagetitle: "FAO Food Outlook 2026: plenty of food, so why are 645 million people hungry?"
 description: "FAO says global food supplies are generally comfortable. Its own hunger report counts 645 million people without enough to eat. The supplies are real. Much of the food is stuck, turned into fuel or fed to animals, and the bill is rising fastest for the countries least able to pay."
 date: 2026-11-30
-draft: true
+draft: false
 image: "ukraine-harvest-vinnytsia.jpg"
 image-alt: "A combine harvester standing in a harvested cereal field in front of a line of trees in Vinnytsia region, Ukraine"
 categories: ["Places & Development", "Economics & Evidence"]
