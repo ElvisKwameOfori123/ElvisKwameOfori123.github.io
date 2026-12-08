@@ -21,10 +21,19 @@ Compiled 19 November 2026. Public sources only; excluded from the Quarto build.
 - "Less than a fifth of the distance": 4.7 / 25 = 18.8%.
 - EPA projections 26 May 2026: agriculture -4% to -19% by 2030 (2018 base); drivers N fertiliser, fertiliser switching, lower livestock numbers: EPA news release.
 - Climate Council 9 Sept 2026: WAM ~19%; 25% achievable if additional diversification measures fully implemented; DAFM time-bound, resourced plan with structured dialogue; 2,527 ha planted in 2025 vs 8,000 target; biomethane far behind: press release.
-- "Helped by lower fertiliser use after prices spiked" (2022-23): from EPA's 2023 provisional inventory commentary (fertiliser N fell after the 2022 price spike); not re-checked against that report this time. Verify before publication.
+- Cause of the fall since 2021: see the pre-publication check below.
 - 25% target set in Sectoral Emissions Ceilings (July 2022) from the 22-30% range in Climate Action Plan 2021; lowest sectoral target. Government documents; known, not re-fetched.
 - Internal links: tree-planting post (1 Oct 2026); fertiliser exceptional aid post (18 Oct 2026).
 
 ## Images
 - Lead: Martin Abegglen, "Dairy cows on pasture in Ireland", 8 May 2009, CC BY-SA 2.0, via Flickr / Wikimedia Commons: https://commons.wikimedia.org/wiki/File:Dairy_cows_on_pasture_in_Ireland.jpg . No people. Stored locally at 1400 px (202 KB).
 - Supporting chart: irish-agriculture-emissions-path.svg, original, from EPA data above. Script kept outside the repo.
+
+## Pre-publication check, 8 December 2026
+
+- 2022: EPA release (July 2023): agriculture down, driven by a 14% cut in fertiliser N use. https://www.epa.ie/news-releases/news-releases-2023/irelands-2022-greenhouse-gas-emissions-show-a-welcome-decrease-but-much-work-remains-to-be-done.php . No mention of prices.
+- 2023: EPA release (July 2024): down due to 18% less fertiliser N, less lime and fewer livestock. https://epa.ie/news-releases/news-releases-2024/irelands-greenhouse-gas-emissions-in-2023-lowest-in-three-decades-.php . No mention of prices.
+- Prices: Irish Times (6 Oct 2023) on the Teagasc sustainability report: the 2022 cut was likely due to high prices. https://www.irishtimes.com/business/farming-food/2023/10/06/emissions-in-agriculture-declined-last-year-driven-by-reductions-in-chemical-nitrogen-fertiliser-teagasc . Secondary report; the Teagasc report itself was not read.
+- 2024: EPA release (July 2025): down primarily due to 2.9% fewer cattle, while fertiliser N use rose 10.6% (provisional). https://www.epa.ie/news-releases/news-releases-2025/irelands-greenhouse-gas-emissions-decrease-by-2-per-cent-in-2024.php
+- The old clause (fall since 2022 helped by lower fertiliser use) was rewritten, and the later "rebounded by 12.7 per cent ... once prices eased" sentence corrected: use rose in both 2024 and 2025. No source was checked for when prices eased, so that phrase was dropped.
+- Newer releases since 19 November 2026: none found on the EPA 2026 news list or the Climate Change Advisory Council news page. Headline figures and chart unchanged.
