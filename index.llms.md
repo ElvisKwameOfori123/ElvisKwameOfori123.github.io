@@ -12,6 +12,16 @@ Research, evidence and ideas by Elvis Kwame Ofori
 
 [All writing →](blog/)
 
+[![Black and white dairy cows grazing a bright green pasture in Ireland under a dark storm sky](./blog/posts/2026-11-19-irish-farm-emissions-2030/dairy-cows-irish-pasture.jpg)](blog/posts/2026-11-19-irish-farm-emissions-2030/index.llms.md)
+
+### [Irish farm emissions: 4.7 per cent down, 25 to go](blog/posts/2026-11-19-irish-farm-emissions-2030/index.llms.md)
+
+Irish agriculture emissions fell by 0.2 per cent in 2025. Cattle numbers fell, fertiliser use and milk output rose, and the sector is now less than halfway to where it promised to be. A revision to the inventory has made the gap harder to see.
+
+Dec 8, 2026
+
+Elvis Kwame Ofori
+
 [![A combine harvester standing in a harvested cereal field in front of a line of trees in Vinnytsia region, Ukraine](./blog/posts/2026-11-30-plenty-of-food-645-million-hungry/ukraine-harvest-vinnytsia.jpg)](blog/posts/2026-11-30-plenty-of-food-645-million-hungry/index.llms.md)
 
 ### [Plenty of food, and 645 million people hungry](blog/posts/2026-11-30-plenty-of-food-645-million-hungry/index.llms.md)
@@ -29,16 +39,6 @@ Elvis Kwame Ofori
 Under the Irish presidency, EU ministers have agreed how the next CAP should work but not how much it gets. The headline cut is 24 per cent. The cut farmers would feel is smaller than that, and still unknown.
 
 Nov 26, 2026
-
-Elvis Kwame Ofori
-
-[![Aerial photograph of braided river channels, floodplain vegetation and neighbouring farmland in the United States, published by the US Geological Survey](./blog/posts/2026-10-22-cop17-biodiversity-connectivity/usgs-naip-river-floodplain.png)](blog/posts/2026-10-22-cop17-biodiversity-connectivity/index.llms.md)
-
-### [The world is protecting more nature. Is it protecting nature better?](blog/posts/2026-10-22-cop17-biodiversity-connectivity/index.llms.md)
-
-At COP17, a new UN assessment exposes the gap between biodiversity pledges and ecological recovery. Why protected areas, connected habitats and working landscapes all matter.
-
-Oct 22, 2026
 
 Elvis Kwame Ofori
 

@@ -2,6 +2,16 @@
 
 Policy, land and agriculture, economics and evidence, science and technology, places and development, and personal ideas.
 
+[![Black and white dairy cows grazing a bright green pasture in Ireland under a dark storm sky](../blog/posts/2026-11-19-irish-farm-emissions-2030/dairy-cows-irish-pasture.jpg)](../blog/posts/2026-11-19-irish-farm-emissions-2030/index.llms.md)
+
+### [Irish farm emissions: 4.7 per cent down, 25 to go](../blog/posts/2026-11-19-irish-farm-emissions-2030/index.llms.md)
+
+Irish agriculture emissions fell by 0.2 per cent in 2025. Cattle numbers fell, fertiliser use and milk output rose, and the sector is now less than halfway to where it promised to be. A revision to the inventory has made the gap harder to see.
+
+Dec 8, 2026
+
+Elvis Kwame Ofori
+
 [![A combine harvester standing in a harvested cereal field in front of a line of trees in Vinnytsia region, Ukraine](../blog/posts/2026-11-30-plenty-of-food-645-million-hungry/ukraine-harvest-vinnytsia.jpg)](../blog/posts/2026-11-30-plenty-of-food-645-million-hungry/index.llms.md)
 
 ### [Plenty of food, and 645 million people hungry](../blog/posts/2026-11-30-plenty-of-food-645-million-hungry/index.llms.md)
@@ -241,8 +251,6 @@ Generative AI is becoming ordinary in classrooms and everyday life. The scientif
 Sep 22, 2026
 
 Elvis Kwame Ofori
-
-[![Wet raised bog landscape at Clara Bog, County Offaly](../blog/posts/2026-09-22-econometrics-to-scenario-thinking/clara-bog.jpg)](../blog/posts/2026-09-22-econometrics-to-scenario-thinking/index.llms.md)
 
 ### [When the future is outside the data](../blog/posts/2026-09-22-econometrics-to-scenario-thinking/index.llms.md)
 
