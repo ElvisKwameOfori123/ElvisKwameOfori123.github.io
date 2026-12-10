@@ -22,3 +22,8 @@ Compiled 19 November 2026. Public sources only; excluded from the Quarto build.
 
 ## Images
 - Lead: Maxdrobot, "Grain Silos and weighing bridge", Nampamba farm, Mpongwe, Zambia, 15 Oct 2005, public domain (PD-self), Wikimedia Commons: https://commons.wikimedia.org/wiki/File:Grain_Silos_and_weighing_bridge.jpg . A commercial farm, not an FRA site; caption says so. No people. Stored locally at 1400 px. The Commons description's '100 tonnes' capacity looks wrong for silos this size, so the caption does not repeat it.
+
+## Pre-publication re-check, 10 December 2026
+- (a) Export ban: searched for any new Zambian maize export ban or restriction since 19 Nov. None found. Ban lifted 9 April 2026 (ZNBC, Daily Nation Zambia); FRA's Kenya contract (540,000 t) signed 9-10 Sept. Passage unchanged.
+- (b) El Niño: NOAA CPC discussion of 12 Nov 2026 (read in full): El Niño Advisory, still strengthening, strong-to-very-strong likely through Jan-Mar 2027, greater than 79% chance. Sentence updated to cite it alongside GEOGLAM's June 63% figure. Next CPC issue due 10 Dec, not checked. Early rains: Malawi's Nation (Dec) reports delayed, uneven rains in southern/central areas; not added to the post.
+- (c) Malawi/FRA: no newer reporting found on Malawi import plans or FRA stocks. USDA FAS projects record 2.6 Mt Zambian ending stocks 2026/27 (secondary, not used). Note: the 200,000 t G2G deal was signed Oct 2025 (Lusaka Times); post wording unchanged.

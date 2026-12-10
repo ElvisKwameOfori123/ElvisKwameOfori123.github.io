@@ -2,8 +2,8 @@
 title: "Southern Africa has a maize surplus. El Niño will test who gets it"
 pagetitle: "El Niño 2026-27: Zambia's record maize stocks and Malawi's shortfall"
 description: "Zambia's state buyer holds a record 3.1 million tonnes of maize as a strong El Niño threatens next year's harvest. The stock is a real buffer. Who pays for it, and whether it crosses the border when it is needed, are older questions."
-date: 2026-11-19
-draft: true
+date: 2026-12-10
+draft: false
 image: "zambia-grain-silos-mpongwe.jpg"
 image-alt: "A row of tall corrugated steel grain silos beside a red earth yard at a farm in Mpongwe, Zambia"
 categories: ["Places & Development", "Land & Agriculture"]
@@ -15,7 +15,7 @@ categories: ["Places & Development", "Land & Agriculture"]
 
 Zambia's Food Reserve Agency bought about 2.7 million tonnes of maize in this year's marketing season, more than five times the 500,000 tonnes it had planned to buy. By September its stocks had reached a record 3.1 million tonnes. On 4 November parliament approved a supplementary budget that includes 14.7 billion kwacha, about $725 million, to pay farmers who had sold maize to the state and were still waiting for their money, and the Treasury plans to borrow most of it on the domestic market, [bne IntelliNews reported](https://www.intellinews.com/zambia-counts-cost-of-record-maize-buying-as-southern-africa-s-glut-meets-el-ni-o-threat-482796).
 
-The Government's case is that this is preparation. A strong El Niño is under way, and in southern Africa El Niño usually means drought. GEOGLAM's crop monitor puts the chance of a very strong event at [63 per cent](https://www.cropmonitor.org/special-reports-202606), and calls southern Africa the region of greatest concern because the main maize season, planted from October to December and harvested from April to June 2027, coincides with the event's forecast peak. "We're spending ahead of time so that, come 2027, those expenses will be limited," Finance Minister Situmbeko Musokotwane told parliament.
+The Government's case is that this is preparation. A strong El Niño is under way, and in southern Africa El Niño usually means drought. NOAA's 12 November update says the event [is still strengthening](https://www.cpc.ncep.noaa.gov/products/analysis_monitoring/enso_advisory/ensodisc.shtml), with a strong-to-very-strong El Niño likely through January to March 2027 (a better than 79 per cent chance). In June GEOGLAM's crop monitor had put the chance of a very strong event at [63 per cent](https://www.cropmonitor.org/special-reports-202606), and it called southern Africa the region of greatest concern because the main maize season, planted from October to December and harvested from April to June 2027, coincides with the event's forecast peak. "We're spending ahead of time so that, come 2027, those expenses will be limited," Finance Minister Situmbeko Musokotwane told parliament.
 
 Next door, Malawi harvested about 3.3 million tonnes this year against national requirements of about 3.5 million, according to its agriculture ministry. It enters the El Niño season already dependent on imports, as it was this year, when it bought Zambian maize under a 200,000-tonne government-to-government deal.
 
