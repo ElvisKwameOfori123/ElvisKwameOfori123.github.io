@@ -12,6 +12,16 @@ Research, evidence and ideas by Elvis Kwame Ofori
 
 [All writing →](blog/)
 
+[![A row of tall corrugated steel grain silos beside a red earth yard at a farm in Mpongwe, Zambia](./blog/posts/2026-11-19-zambia-maize-el-nino/zambia-grain-silos-mpongwe.jpg)](blog/posts/2026-11-19-zambia-maize-el-nino/index.llms.md)
+
+### [Southern Africa has a maize surplus. El Niño will test who gets it](blog/posts/2026-11-19-zambia-maize-el-nino/index.llms.md)
+
+Zambia’s state buyer holds a record 3.1 million tonnes of maize as a strong El Niño threatens next year’s harvest. The stock is a real buffer. Who pays for it, and whether it crosses the border when it is needed, are older questions.
+
+Dec 10, 2026
+
+Elvis Kwame Ofori
+
 [![Black and white dairy cows grazing a bright green pasture in Ireland under a dark storm sky](./blog/posts/2026-11-19-irish-farm-emissions-2030/dairy-cows-irish-pasture.jpg)](blog/posts/2026-11-19-irish-farm-emissions-2030/index.llms.md)
 
 ### [Irish farm emissions: 4.7 per cent down, 25 to go](blog/posts/2026-11-19-irish-farm-emissions-2030/index.llms.md)
@@ -29,16 +39,6 @@ Elvis Kwame Ofori
 FAO says global food supplies are generally comfortable. Its own hunger report counts 645 million people without enough to eat. The supplies are real. Much of the food is stuck, turned into fuel or fed to animals, and the bill is rising fastest for the countries least able to pay.
 
 Nov 30, 2026
-
-Elvis Kwame Ofori
-
-[![Round bales lying on a harvested field south of Carlow town, with hedgerows and trees under a blue sky](./blog/posts/2026-11-19-cap-budget-irish-presidency/carlow-round-bales.jpg)](blog/posts/2026-11-19-cap-budget-irish-presidency/index.llms.md)
-
-### [Ireland is chairing the CAP budget fight it is also fighting](blog/posts/2026-11-19-cap-budget-irish-presidency/index.llms.md)
-
-Under the Irish presidency, EU ministers have agreed how the next CAP should work but not how much it gets. The headline cut is 24 per cent. The cut farmers would feel is smaller than that, and still unknown.
-
-Nov 26, 2026
 
 Elvis Kwame Ofori
 

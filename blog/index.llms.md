@@ -2,6 +2,16 @@
 
 Policy, land and agriculture, economics and evidence, science and technology, places and development, and personal ideas.
 
+[![A row of tall corrugated steel grain silos beside a red earth yard at a farm in Mpongwe, Zambia](../blog/posts/2026-11-19-zambia-maize-el-nino/zambia-grain-silos-mpongwe.jpg)](../blog/posts/2026-11-19-zambia-maize-el-nino/index.llms.md)
+
+### [Southern Africa has a maize surplus. El Niño will test who gets it](../blog/posts/2026-11-19-zambia-maize-el-nino/index.llms.md)
+
+Zambia’s state buyer holds a record 3.1 million tonnes of maize as a strong El Niño threatens next year’s harvest. The stock is a real buffer. Who pays for it, and whether it crosses the border when it is needed, are older questions.
+
+Dec 10, 2026
+
+Elvis Kwame Ofori
+
 [![Black and white dairy cows grazing a bright green pasture in Ireland under a dark storm sky](../blog/posts/2026-11-19-irish-farm-emissions-2030/dairy-cows-irish-pasture.jpg)](../blog/posts/2026-11-19-irish-farm-emissions-2030/index.llms.md)
 
 ### [Irish farm emissions: 4.7 per cent down, 25 to go](../blog/posts/2026-11-19-irish-farm-emissions-2030/index.llms.md)
@@ -241,8 +251,6 @@ Some environmental problems do not stop at the farm gate. Ireland’s ACRES land
 Sep 22, 2026
 
 Elvis Kwame Ofori
-
-[![Four secondary-school students in uniform gathered around one laptop at a classroom desk](../blog/posts/2026-09-22-ai-needs-evidence-not-anecdotes/students-shared-laptop.jpg)](../blog/posts/2026-09-22-ai-needs-evidence-not-anecdotes/index.llms.md)
 
 ### [AI is becoming ordinary. The evidence about its effects is still catching up](../blog/posts/2026-09-22-ai-needs-evidence-not-anecdotes/index.llms.md)
 
