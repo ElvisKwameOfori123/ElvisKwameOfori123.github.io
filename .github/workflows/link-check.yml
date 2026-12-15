@@ -21,7 +21,7 @@ jobs:
           fetch-depth: 0
 
       - name: Set up Python
-        uses: actions/setup-python@v5
+        uses: actions/setup-python@v7
         with:
           python-version: "3.12"
 
@@ -44,7 +44,7 @@ jobs:
 
       - name: Upload site-health report
         if: always()
-        uses: actions/upload-artifact@v4
+        uses: actions/upload-artifact@v7
         with:
           name: site-health-report
           path: ./site-health-report.md
@@ -65,6 +65,9 @@ jobs:
       # the Juhro et al. 2026 article is verified via Crossref (10.1016/j.igd.2026.100378).
       # caricom.org serves an incomplete TLS certificate chain, which browsers
       # repair but the checker rejects (seen 26 Nov 2026); the link is correct.
+      # africarenewal.un.org also serves an incomplete TLS certificate chain,
+      # which browsers repair but the checker rejects (seen Dec 2026); the link
+      # is verified live (HTTP 200).
       # journal.societyofirishforesters.ie is excluded because its TLS
       # certificate expired in December 2025; the links are correct primary
       # sources. Remove the exclusion once the journal renews its certificate.
@@ -83,6 +86,7 @@ jobs:
             --exclude '^https://journal\.societyofirishforesters\.ie/'
             --exclude '^https://eur-lex\.europa\.eu/'
             --exclude '^https://caricom\.org/'
+            --exclude '^https://africarenewal\.un\.org/'
             --exclude '^https://www\.sciencedirect\.com/science/article/pii/S2949753126000561$'
             --exclude '^https://(doi\.org/10\.1088/|iopscience\.iop\.org/)'
             --exclude '^https://yalebooks\.yale\.edu/book/9780300078152/seeing-like-a-state/$'
@@ -109,7 +113,7 @@ jobs:
 
       - name: Upload link-check report
         if: always()
-        uses: actions/upload-artifact@v4
+        uses: actions/upload-artifact@v7
         with:
           name: link-check-report
           path: ./lychee-report.md
